@@ -1,0 +1,19 @@
+{
+  "name": "tool-fuzz",
+  "version": "1.0.0",
+  "description": "Fuzz-test your AI agent's tools: generates hostile and boundary arguments from a tool's JSON Schema (OpenAI, Anthropic, MCP), runs your handler on each, and reports crashes. Zero dependencies.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "bin": { "tool-fuzz": "bin/cli.js" },
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "files": ["index.js", "index.d.ts", "bin", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/t.test.js" },
+  "keywords": ["llm", "agent", "tools", "fuzz", "fuzzing", "testing", "json-schema", "function-calling", "tool-calling", "mcp", "openai", "anthropic", "ai"],
+  "author": "Ahmad Hassan Khan",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/mrahmadhassankhan/tool-fuzz.git" },
+  "homepage": "https://github.com/mrahmadhassankhan/tool-fuzz#readme",
+  "bugs": { "url": "https://github.com/mrahmadhassankhan/tool-fuzz/issues" },
+  "engines": { "node": ">=18" }
+}
